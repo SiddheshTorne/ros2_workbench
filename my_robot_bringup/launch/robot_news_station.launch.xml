@@ -1,0 +1,20 @@
+<launch>
+    <node pkg= "my_py_pkg" exec= "robot_news_station" name = "robot_news_station_glskard" >
+        <param from="$(find-pkg-share my_robot_bringup)/config/robot_name.yaml" />
+    </node>
+    <node pkg= "my_py_pkg" exec= "robot_news_station" name = "robot_news_station_bb8" >
+        <param from="$(find-pkg-share my_robot_bringup)/config/robot_name.yaml" />
+    </node>
+    <node pkg= "my_py_pkg" exec= "robot_news_station" name = "robot_news_station_daneel" >
+        <param from="$(find-pkg-share my_robot_bringup)/config/robot_name.yaml" />
+    </node>
+    <node pkg= "my_py_pkg" exec= "robot_news_station" name = "robot_news_station_lander" >
+        <param from="$(find-pkg-share my_robot_bringup)/config/robot_name.yaml" />
+    </node>
+    <node pkg= "my_py_pkg" exec= "robot_news_station" name = "robot_news_station_c3po" >
+        <param from="$(find-pkg-share my_robot_bringup)/config/robot_name.yaml" />
+    </node>
+    <node pkg= "my_py_pkg" exec= "robot_news_subcriber">
+    </node>
+
+</launch>
